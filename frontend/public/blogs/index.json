@@ -1,5 +1,22 @@
 [
   {
+    "slug": "2026-12-05-programming-education-and-coding-skills",
+    "title": "Programming Education and Coding Skills",
+    "description": "A concise education-news summary covering recent developments in Programming and the common themes connecting them.",
+    "topic": "Programming Education and Coding Skills",
+    "category": "Programming",
+    "publishedAt": "2026-12-05T11:59:06.810982+00:00",
+    "readTime": "3 min read",
+    "heroImage": {
+      "url": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "sourceUrl": "https://www.pexels.com/photo/turned-on-monitor-screen-1181675/",
+      "credit": "Pexels free photo",
+      "alt": "Programming code displayed on a computer screen",
+      "kind": "pexels",
+      "placement": "hero"
+    }
+  },
+  {
     "slug": "2026-12-04-technology-education-and-digital-skills",
     "title": "Technology Education and Digital Skills",
     "description": "A concise education-news summary covering recent developments in IT & Technology and the common themes connecting them.",
@@ -998,23 +1015,6 @@
       "sourceUrl": "https://www.pexels.com/photo/books-on-library-shelf-256417/",
       "credit": "Pexels free photo",
       "alt": "Library books for competitive exam preparation",
-      "kind": "pexels",
-      "placement": "hero"
-    }
-  },
-  {
-    "slug": "2026-10-03-higher-education-admissions-and-student-support",
-    "title": "Higher Education: Admissions and Student Support",
-    "description": "A concise education-news summary covering recent developments in Bachelors / Masters and the common themes connecting them.",
-    "topic": "Higher Education: Admissions and Student Support",
-    "category": "Bachelors / Masters",
-    "publishedAt": "2026-10-03T09:10:30.335476+00:00",
-    "readTime": "3 min read",
-    "heroImage": {
-      "url": "https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "sourceUrl": "https://www.pexels.com/photo/people-walking-in-a-campus-267885/",
-      "credit": "Pexels free photo",
-      "alt": "Students walking on a university campus",
       "kind": "pexels",
       "placement": "hero"
     }
