@@ -1,5 +1,22 @@
 [
   {
+    "slug": "2026-12-12-higher-education-admissions-and-student-support",
+    "title": "Higher Education: Admissions and Student Support",
+    "description": "A concise education-news summary covering recent developments in Bachelors / Masters and the common themes connecting them.",
+    "topic": "Higher Education: Admissions and Student Support",
+    "category": "Bachelors / Masters",
+    "publishedAt": "2026-12-12T18:16:13.505392+00:00",
+    "readTime": "3 min read",
+    "heroImage": {
+      "url": "https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "sourceUrl": "https://www.pexels.com/photo/people-walking-in-a-campus-267885/",
+      "credit": "Pexels free photo",
+      "alt": "Students walking on a university campus",
+      "kind": "pexels",
+      "placement": "hero"
+    }
+  },
+  {
     "slug": "2026-12-11-o-and-a-level-exam-preparation-updates",
     "title": "O and A Level Exam Preparation Updates",
     "description": "A concise education-news summary covering recent developments in O & A Level and the common themes connecting them.",
@@ -998,23 +1015,6 @@
       "sourceUrl": "https://www.pexels.com/photo/a-child-studying-with-a-tutor-5212345/",
       "credit": "Pexels free photo",
       "alt": "Child studying with a tutor at a desk",
-      "kind": "pexels",
-      "placement": "hero"
-    }
-  },
-  {
-    "slug": "2026-10-10-design-and-multimedia-education",
-    "title": "Design and Multimedia Education",
-    "description": "A concise education-news summary covering recent developments in Graphics & Multimedia and the common themes connecting them.",
-    "topic": "Design and Multimedia Education",
-    "category": "Graphics & Multimedia",
-    "publishedAt": "2026-10-10T09:52:09.027001+00:00",
-    "readTime": "3 min read",
-    "heroImage": {
-      "url": "https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "sourceUrl": "https://www.pexels.com/photo/person-using-computer-196645/",
-      "credit": "Pexels free photo",
-      "alt": "Designer working on a laptop for multimedia projects",
       "kind": "pexels",
       "placement": "hero"
     }
