@@ -1,5 +1,22 @@
 [
   {
+    "slug": "2026-12-27-english-language-learning-and-communication",
+    "title": "English Language Learning and Communication",
+    "description": "A concise education-news summary covering recent developments in English Language and the common themes connecting them.",
+    "topic": "English Language Learning and Communication",
+    "category": "English Language",
+    "publishedAt": "2026-12-27T10:19:05.233018+00:00",
+    "readTime": "3 min read",
+    "heroImage": {
+      "url": "https://images.pexels.com/photos/8423402/pexels-photo-8423402.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "sourceUrl": "https://www.pexels.com/photo/students-on-a-classroom-8423402/",
+      "credit": "Pexels free photo by Pavel Danilyuk",
+      "alt": "Students practising English in a classroom discussion",
+      "kind": "pexels",
+      "placement": "hero"
+    }
+  },
+  {
     "slug": "2026-12-26-quran-memorization-and-tajweed-education",
     "title": "Quran Memorization and Tajweed Education",
     "description": "A concise education-news summary covering recent developments in Qur'an & Tajweed and the common themes connecting them.",
@@ -998,23 +1015,6 @@
       "sourceUrl": "https://www.pexels.com/photo/person-pointing-to-an-open-book-7249288/",
       "credit": "Pexels free photo",
       "alt": "Teacher pointing to Quran text during a learning session",
-      "kind": "pexels",
-      "placement": "hero"
-    }
-  },
-  {
-    "slug": "2026-10-26-programming-education-and-coding-skills",
-    "title": "Programming Education and Coding Skills",
-    "description": "A concise education-news summary covering recent developments in Programming and the common themes connecting them.",
-    "topic": "Programming Education and Coding Skills",
-    "category": "Programming",
-    "publishedAt": "2026-10-26T08:57:16.715972+00:00",
-    "readTime": "3 min read",
-    "heroImage": {
-      "url": "https://images.pexels.com/photos/1181675/pexels-photo-1181675.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "sourceUrl": "https://www.pexels.com/photo/turned-on-monitor-screen-1181675/",
-      "credit": "Pexels free photo",
-      "alt": "Programming code displayed on a computer screen",
       "kind": "pexels",
       "placement": "hero"
     }
