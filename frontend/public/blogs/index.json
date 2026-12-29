@@ -1,5 +1,22 @@
 [
   {
+    "slug": "2026-12-29-design-and-multimedia-education",
+    "title": "Design and Multimedia Education",
+    "description": "A concise education-news summary covering recent developments in Graphics & Multimedia and the common themes connecting them.",
+    "topic": "Design and Multimedia Education",
+    "category": "Graphics & Multimedia",
+    "publishedAt": "2026-12-29T11:00:02.768441+00:00",
+    "readTime": "3 min read",
+    "heroImage": {
+      "url": "https://images.pexels.com/photos/196645/pexels-photo-196645.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "sourceUrl": "https://www.pexels.com/photo/person-using-computer-196645/",
+      "credit": "Pexels free photo",
+      "alt": "Designer working on a laptop for multimedia projects",
+      "kind": "pexels",
+      "placement": "hero"
+    }
+  },
+  {
     "slug": "2026-12-28-ielts-and-english-proficiency-testing",
     "title": "IELTS and English Proficiency Testing",
     "description": "A concise education-news summary covering recent developments in IELTS and the common themes connecting them.",
@@ -998,23 +1015,6 @@
       "sourceUrl": "https://www.pexels.com/photo/person-holding-a-pencil-3768126/",
       "credit": "Pexels free photo",
       "alt": "Learner preparing written answers for an English test",
-      "kind": "pexels",
-      "placement": "hero"
-    }
-  },
-  {
-    "slug": "2026-10-28-english-language-learning-and-communication",
-    "title": "English Language Learning and Communication",
-    "description": "A concise education-news summary covering recent developments in English Language and the common themes connecting them.",
-    "topic": "English Language Learning and Communication",
-    "category": "English Language",
-    "publishedAt": "2026-10-28T09:41:14.245111+00:00",
-    "readTime": "3 min read",
-    "heroImage": {
-      "url": "https://images.pexels.com/photos/5212331/pexels-photo-5212331.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "sourceUrl": "https://www.pexels.com/photo/students-sitting-in-their-classroom-5212331/",
-      "credit": "Pexels free photo by Max Fischer",
-      "alt": "Students learning with a teacher in a bright classroom",
       "kind": "pexels",
       "placement": "hero"
     }
