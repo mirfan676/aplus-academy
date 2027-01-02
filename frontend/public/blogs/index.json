@@ -1,5 +1,22 @@
 [
   {
+    "slug": "2027-01-02-competitive-exams-and-assessment-updates",
+    "title": "Competitive Exams and Assessment Updates",
+    "description": "A concise education-news summary covering recent developments in Competitive Exams and the common themes connecting them.",
+    "topic": "Competitive Exams and Assessment Updates",
+    "category": "Competitive Exams",
+    "publishedAt": "2027-01-02T10:25:51.098818+00:00",
+    "readTime": "3 min read",
+    "heroImage": {
+      "url": "https://images.pexels.com/photos/256417/pexels-photo-256417.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "sourceUrl": "https://www.pexels.com/photo/books-on-library-shelf-256417/",
+      "credit": "Pexels free photo",
+      "alt": "Library books for competitive exam preparation",
+      "kind": "pexels",
+      "placement": "hero"
+    }
+  },
+  {
     "slug": "2027-01-01-higher-education-admissions-and-student-support",
     "title": "Higher Education: Admissions and Student Support",
     "description": "A concise education-news summary covering recent developments in Bachelors / Masters and the common themes connecting them.",
@@ -998,23 +1015,6 @@
       "sourceUrl": "https://www.pexels.com/photo/books-on-library-shelf-256417/",
       "credit": "Pexels free photo",
       "alt": "Library books for competitive exam preparation",
-      "kind": "pexels",
-      "placement": "hero"
-    }
-  },
-  {
-    "slug": "2026-11-02-higher-education-admissions-and-student-support",
-    "title": "Higher Education: Admissions and Student Support",
-    "description": "A concise education-news summary covering recent developments in Bachelors / Masters and the common themes connecting them.",
-    "topic": "Higher Education: Admissions and Student Support",
-    "category": "Bachelors / Masters",
-    "publishedAt": "2026-11-02T11:10:36.369647+00:00",
-    "readTime": "3 min read",
-    "heroImage": {
-      "url": "https://images.pexels.com/photos/159711/books-bookstore-book-reading-159711.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "sourceUrl": "https://www.pexels.com/photo/books-bookstore-book-reading-159711/",
-      "credit": "Pexels free photo",
-      "alt": "University books arranged for study",
       "kind": "pexels",
       "placement": "hero"
     }
